@@ -41,14 +41,6 @@ The script performs the following steps:
 9. **Select Fee Policy** - Choose the fastest (lowest cooldown) policy
 10. **Confirmation** - Displays the scheduled execution time
 
-## Key Differences from JavaScript Version
-
-- Uses `web3.py` instead of `web3.js` and `ethers.js`
-- Uses `eth-account` for account management and signing
-- Uses `requests` library for HTTP calls instead of `axios`
-- Synchronous execution instead of async (can be made async if needed)
-- Python-style naming conventions (snake_case instead of camelCase)
-
 ## Requirements
 
 - Python 3.8+
